@@ -53,7 +53,6 @@ Prompt Engineering aur Context Engineering ko basic se advanced level tak step-b
 
 # Topic 01 — Prompt Structure
 
-<badge-placeholder>
 
 ## 1. Prompt Structure kya hai?
 
